@@ -1,0 +1,507 @@
+# Copyright (C) 2026 Stylchat
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Stylchat for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/stylchat-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-30T00:26:54+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: stylchat-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: stylchat-for-woocommerce.php
+#: admin/views/disconnected.php:17
+msgid "Stylchat for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: stylchat-for-woocommerce.php
+msgid "https://www.stylchat.com/woocommerce"
+msgstr ""
+
+#. Description of the plugin
+#: stylchat-for-woocommerce.php
+msgid "AI chat with WooCommerce add-to-cart and order lookup. Catalog sync is available on paid Managed plans."
+msgstr ""
+
+#. Author of the plugin
+#: stylchat-for-woocommerce.php
+#: admin/class-stylchat-admin.php:35
+msgid "Stylchat"
+msgstr ""
+
+#. Author URI of the plugin
+#: stylchat-for-woocommerce.php
+msgid "https://stylchat.com"
+msgstr ""
+
+#: admin/class-stylchat-admin.php:34
+#: admin/views/connected.php:28
+msgid "Stylchat AI Assistant"
+msgstr ""
+
+#: admin/class-stylchat-admin.php:95
+msgid "Are you sure you want to disconnect Stylchat? The chat widget will stop displaying on your storefront."
+msgstr ""
+
+#: admin/class-stylchat-admin.php:96
+msgid "Syncing catalog..."
+msgstr ""
+
+#: admin/class-stylchat-admin.php:97
+msgid "Sync complete!"
+msgstr ""
+
+#: admin/class-stylchat-admin.php:98
+msgid "Sync encountered an error. Check logs for details."
+msgstr ""
+
+#: admin/class-stylchat-admin.php:99
+msgid "Could not schedule the sync."
+msgstr ""
+
+#: admin/class-stylchat-admin.php:115
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: admin/class-stylchat-admin.php:176
+msgid "Catalog sync needs a 1-click connection. Disconnect, then use \"Connect with Stylchat\"."
+msgstr ""
+
+#: admin/class-stylchat-admin.php:179
+msgid "Catalog sync queued successfully."
+msgstr ""
+
+#: admin/class-stylchat-settings.php:24
+msgid "Stylchat AI"
+msgstr ""
+
+#: admin/class-stylchat-settings.php:34
+msgid "E-Commerce Features"
+msgstr ""
+
+#: admin/class-stylchat-settings.php:36
+msgid "Control how the AI interacts with your storefront."
+msgstr ""
+
+#: admin/class-stylchat-settings.php:40
+#: admin/views/disconnected.php:46
+msgid "In-Chat Add to Cart"
+msgstr ""
+
+#: admin/class-stylchat-settings.php:41
+msgid "Allow customers to add recommended products directly to their cart from the chat conversation."
+msgstr ""
+
+#: admin/class-stylchat-settings.php:51
+msgid "Catalog Sync Configuration"
+msgstr ""
+
+#: admin/class-stylchat-settings.php:53
+msgid "Fine-tune background catalog synchronization performance."
+msgstr ""
+
+#: admin/class-stylchat-settings.php:57
+msgid "Batch Size"
+msgstr ""
+
+#: admin/class-stylchat-settings.php:58
+msgid "Number of products processed per Action Scheduler job (10 - 250). Lower values reduce server memory usage on shared hosting."
+msgstr ""
+
+#: admin/class-stylchat-settings.php:73
+msgid "Privacy & GDPR Compliance"
+msgstr ""
+
+#: admin/class-stylchat-settings.php:75
+msgid "Customer data protection and consent settings."
+msgstr ""
+
+#: admin/class-stylchat-settings.php:79
+msgid "Require Cookie Consent"
+msgstr ""
+
+#: admin/class-stylchat-settings.php:80
+#: admin/views/connected.php:123
+msgid "Wait for marketing consent when WP Consent API or CookieYes is active. Without a supported consent plugin, the widget loads immediately after connection, even when this setting is on."
+msgstr ""
+
+#: admin/class-stylchat-settings.php:86
+msgid "Show Widget Credit"
+msgstr ""
+
+#: admin/class-stylchat-settings.php:87
+#: admin/views/connected.php:128
+msgid "Show the widget footer credit and link on this WordPress site. Off by default; the chat works without it."
+msgstr ""
+
+#: admin/class-stylchat-settings.php:110
+msgid "Troubleshooting & Logs"
+msgstr ""
+
+#: admin/class-stylchat-settings.php:111
+msgid "Stylchat writes detailed activity records to WooCommerce Logger."
+msgstr ""
+
+#: admin/class-stylchat-settings.php:112
+msgid "View WooCommerce Logs"
+msgstr ""
+
+#: admin/views/connected.php:31
+msgid "Connected & Active"
+msgstr ""
+
+#: admin/views/connected.php:38
+#: stylchat-for-woocommerce.php:44
+msgid "Settings"
+msgstr ""
+
+#: admin/views/connected.php:47
+msgid "Store Connection"
+msgstr ""
+
+#: admin/views/connected.php:47
+msgid "Website Connection"
+msgstr ""
+
+#: admin/views/connected.php:50
+msgid "Widget ID:"
+msgstr ""
+
+#: admin/views/connected.php:54
+msgid "Widget Script:"
+msgstr ""
+
+#: admin/views/connected.php:55
+msgid "Auto-Injected"
+msgstr ""
+
+#: admin/views/connected.php:59
+msgid "Cart Bridge:"
+msgstr ""
+
+#: admin/views/connected.php:60
+msgid "AJAX Enabled"
+msgstr ""
+
+#: admin/views/connected.php:69
+msgid "Catalog Synchronization"
+msgstr ""
+
+#: admin/views/connected.php:73
+msgid "Products Synced"
+msgstr ""
+
+#: admin/views/connected.php:77
+msgid "Total in Store"
+msgstr ""
+
+#: admin/views/connected.php:93
+msgid "Catalog sync is off: this site was connected with a Widget ID. Disconnect and use \"Connect with Stylchat\" to sync products."
+msgstr ""
+
+#: admin/views/connected.php:97
+msgid "Sync in progress..."
+msgstr ""
+
+#. translators: %s: Human time diff
+#: admin/views/connected.php:100
+#, php-format
+msgid "Last synced: %s ago"
+msgstr ""
+
+#: admin/views/connected.php:102
+msgid "Ready to sync"
+msgstr ""
+
+#: admin/views/connected.php:108
+msgid "Re-sync Catalog"
+msgstr ""
+
+#: admin/views/connected.php:117
+msgid "Privacy"
+msgstr ""
+
+#: admin/views/connected.php:130
+msgid "Save"
+msgstr ""
+
+#: admin/views/connected.php:137
+msgid "Disconnect Stylchat"
+msgstr ""
+
+#: admin/views/connected.php:141
+msgid "Disconnecting removes the Widget ID and access token from this site and immediately deactivates the chat widget on your storefront."
+msgstr ""
+
+#: admin/views/connected.php:143
+msgid "Disconnecting will remove your widget ID and immediately deactivate the chat widget on your website."
+msgstr ""
+
+#: admin/views/connected.php:148
+msgid "Disconnect Store"
+msgstr ""
+
+#: admin/views/connected.php:148
+msgid "Disconnect Site"
+msgstr ""
+
+#: admin/views/disconnected.php:21
+msgid "Supercharge your store with Stylchat AI"
+msgstr ""
+
+#: admin/views/disconnected.php:23
+msgid "Supercharge your website with Stylchat AI"
+msgstr ""
+
+#: admin/views/disconnected.php:30
+msgid "Add AI chat, in-chat add-to-cart, and order lookup. Product catalog sync requires a Managed Starter or Pro plan."
+msgstr ""
+
+#: admin/views/disconnected.php:32
+msgid "Turn visitors into engaged customers with intelligent 24/7 AI chat, automated lead capture, and instant answers about your services."
+msgstr ""
+
+#: admin/views/disconnected.php:41
+msgid "Live Catalog Sync"
+msgstr ""
+
+#: admin/views/disconnected.php:42
+msgid "Available with a connected Managed Starter or Pro plan. Syncs WooCommerce products, variations, and stock status."
+msgstr ""
+
+#: admin/views/disconnected.php:47
+msgid "Customers can add recommended products straight to their cart without leaving the conversation."
+msgstr ""
+
+#: admin/views/disconnected.php:51
+msgid "Instant Order Tracking"
+msgstr ""
+
+#: admin/views/disconnected.php:52
+msgid "Securely delivers real-time shipping updates and order status directly inside the chat window."
+msgstr ""
+
+#: admin/views/disconnected.php:57
+msgid "Instant 24/7 Support"
+msgstr ""
+
+#: admin/views/disconnected.php:58
+msgid "Engage visitors immediately, answer complex inquiries, and guide them across your website."
+msgstr ""
+
+#: admin/views/disconnected.php:62
+msgid "Automated Lead Capture"
+msgstr ""
+
+#: admin/views/disconnected.php:63
+msgid "Collect qualified contact details and inquiries directly through customizable chat flows."
+msgstr ""
+
+#: admin/views/disconnected.php:67
+msgid "Full Brand Customization"
+msgstr ""
+
+#: admin/views/disconnected.php:68
+msgid "Matches your website colors, typography, avatar, and style effortlessly from your cloud dashboard."
+msgstr ""
+
+#: admin/views/disconnected.php:76
+msgid "Connect with Stylchat"
+msgstr ""
+
+#: admin/views/disconnected.php:81
+msgid "No API keys required. You sign in to Stylchat and choose a widget; this site then receives a private access token."
+msgstr ""
+
+#: admin/views/disconnected.php:83
+msgid "Connect securely to deploy your AI chat assistant in seconds."
+msgstr ""
+
+#: admin/views/disconnected.php:91
+msgid "Testing on localhost or manual setup? Enter Widget ID directly"
+msgstr ""
+
+#: admin/views/disconnected.php:98
+msgid "Save & Connect"
+msgstr ""
+
+#: includes/class-stylchat-oauth.php:75
+msgid "Unauthorized access."
+msgstr ""
+
+#: includes/class-stylchat-oauth.php:85
+msgid "Authentication failed: Invalid security state. Please try connecting again."
+msgstr ""
+
+#: includes/class-stylchat-oauth.php:104
+msgid "Could not complete the connection with Stylchat. Please try connecting again."
+msgstr ""
+
+#: includes/class-stylchat-oauth.php:129
+msgid "Connected successfully! Redirecting..."
+msgstr ""
+
+#: includes/class-stylchat-oauth.php:171
+#: includes/class-stylchat-oauth.php:241
+msgid "Unauthorized."
+msgstr ""
+
+#: includes/class-stylchat-oauth.php:203
+msgid "Store successfully disconnected from Stylchat."
+msgstr ""
+
+#: includes/class-stylchat-oauth.php:250
+msgid "That does not look like a Stylchat Widget ID. Copy it again from your Stylchat dashboard."
+msgstr ""
+
+#. translators: %s: Stylchat widget ID.
+#: includes/class-stylchat-oauth.php:268
+#, php-format
+msgid "Widget ID %s saved. The chat widget is live, but catalog sync needs \"Connect with Stylchat\"."
+msgstr ""
+
+#: includes/class-stylchat-privacy.php:28
+msgid "This site uses the Stylchat AI chat widget, operated by Trailops LLC, to provide shopping assistance and customer service. When the widget loads, your IP address and browser user agent are sent to Stylchat. Messages you type in the chat, including any personal details you choose to share, are processed and stored by Stylchat for up to 6 months. Order status lookups check the order number and billing email you enter against this store; if lookups for an order are paused after repeated failed attempts, a matching lookup emails the order status to its billing address instead. See the Stylchat privacy policy: https://www.stylchat.com/privacy"
+msgstr ""
+
+#: includes/class-stylchat-privacy.php:44
+#: includes/class-stylchat-privacy.php:94
+msgid "Stylchat Customer Data"
+msgstr ""
+
+#: includes/class-stylchat-privacy.php:65
+msgid "Stylchat AI Interaction Records"
+msgstr ""
+
+#: includes/class-stylchat-privacy.php:69
+msgid "Customer Email"
+msgstr ""
+
+#: includes/class-stylchat-privacy.php:73
+msgid "Service Provider"
+msgstr ""
+
+#: includes/class-stylchat-privacy.php:111
+msgid "Stylchat stores no personal data on this site. Chat conversations are held by Stylchat for up to 6 months; contact Stylchat to request earlier deletion."
+msgstr ""
+
+#: includes/class-stylchat-rest.php:117
+msgid "For security, chat lookups for this order are paused. If the order number and email you entered match, the order status is on its way to that email address."
+msgstr ""
+
+#: includes/class-stylchat-rest.php:172
+msgid "WooCommerce is not active."
+msgstr ""
+
+#: includes/class-stylchat-rest.php:181
+msgid "Too many requests. Please wait a minute before trying again."
+msgstr ""
+
+#: includes/class-stylchat-rest.php:189
+msgid "Order ID and email are required."
+msgstr ""
+
+#: includes/class-stylchat-rest.php:221
+msgid "No order found matching the provided details."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/class-stylchat-rest.php:305
+#, php-format
+msgid "Status of your order #%s"
+msgstr ""
+
+#: includes/class-stylchat-rest.php:308
+msgid "Status"
+msgstr ""
+
+#: includes/class-stylchat-rest.php:309
+msgid "Date"
+msgstr ""
+
+#: includes/class-stylchat-rest.php:310
+msgid "Total"
+msgstr ""
+
+#. translators: %s: store name.
+#: includes/class-stylchat-rest.php:315
+#, php-format
+msgid "Someone asked about this order in the chat on %s. Here is its current status. If that wasn't you, you can ignore this email."
+msgstr ""
+
+#: includes/class-stylchat-rest.php:337
+msgid "Track package"
+msgstr ""
+
+#: includes/class-stylchat-rest.php:344
+msgid "View this order in your account"
+msgstr ""
+
+#: includes/class-stylchat-sync.php:300
+msgid "No widget is connected."
+msgstr ""
+
+#. translators: %s: connection error message.
+#: includes/class-stylchat-sync.php:320
+#, php-format
+msgid "Could not reach Stylchat: %s"
+msgstr ""
+
+#: includes/class-stylchat-sync.php:348
+msgid "Stylchat rejected the access token for this store. Disconnect, then connect with Stylchat again."
+msgstr ""
+
+#: includes/class-stylchat-sync.php:351
+msgid "Catalog sync needs an active Stylchat Starter or Pro plan. Free plans do not include it."
+msgstr ""
+
+#. translators: %d: maximum products allowed by the plan.
+#: includes/class-stylchat-sync.php:355
+#, php-format
+msgid "Your catalog is larger than your Stylchat plan allows (%d products)."
+msgstr ""
+
+#: includes/class-stylchat-sync.php:358
+msgid "Catalog sync is not available for this widget. It needs a Managed widget on the Starter or Pro plan."
+msgstr ""
+
+#: includes/class-stylchat-sync.php:361
+msgid "Stylchat is rate limiting this store. Sync will retry automatically."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-stylchat-sync.php:364
+#, php-format
+msgid "Stylchat returned an error (HTTP %d) during sync."
+msgstr ""
+
+#: includes/class-stylchat-sync.php:577
+msgid "Catalog sync stopped before it finished. Click \"Re-sync Catalog\" to run it again. Details are in the WooCommerce logs (source: stylchat-sync)."
+msgstr ""
+
+#: includes/class-stylchat-widget.php:171
+msgid "Added to cart!"
+msgstr ""
+
+#: includes/class-stylchat-widget.php:172
+msgid "Options required. Please select them on the product page."
+msgstr ""
+
+#: includes/class-stylchat-widget.php:173
+msgid "Could not add item to cart."
+msgstr ""
+
+#: includes/class-stylchat-widget.php:174
+msgid "Network error communicating with store."
+msgstr ""
+
+#: stylchat-for-woocommerce.php:71
+msgid "Stylchat for WooCommerce requires PHP 7.4 or higher."
+msgstr ""
