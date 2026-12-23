@@ -117,7 +117,7 @@ class Stylchat_Widget {
 			array(
 				'src'        => $script_url,
 				'config'     => $config,
-				'mode'       => get_option( 'stylchat_consent_mode', 'wp_consent_api' ),
+				'mode'       => self::consent_mode(),
 				'category'   => get_option( 'stylchat_consent_category', 'marketing' ),
 				'consentApi' => function_exists( 'wp_has_consent' ),
 				'cookieyes'  => $this->cookieyes_active(),
@@ -133,15 +133,43 @@ class Stylchat_Widget {
 	}
 
 	/**
+	 * The consent mode the widget loader uses. "auto" (the default) follows what the store
+	 * has: WP Consent API when a banner plugin provides it, the CookieYes banner when
+	 * present, otherwise the built-in "Load chat assistant" button, so the chat is never
+	 * silently blocked on a store without a consent banner.
+	 *
+	 * @return string wp_consent_api|custom|builtin|legacy
+	 */
+	public static function consent_mode() {
+		$mode = get_option( 'stylchat_consent_mode', 'auto' );
+		if ( 'auto' !== $mode ) {
+			return $mode;
+		}
+		if ( function_exists( 'wp_has_consent' ) ) {
+			return 'wp_consent_api';
+		}
+		return self::cookieyes_installed() ? 'legacy' : 'builtin';
+	}
+
+	/**
+	 * Whether the CookieYes plugin is active (single site or network).
+	 *
+	 * @return bool
+	 */
+	public static function cookieyes_installed() {
+		$plugin = 'cookie-law-info/cookie-law-info.php';
+		return in_array( $plugin, (array) get_option( 'active_plugins', array() ), true )
+			|| ( is_multisite() && array_key_exists( $plugin, (array) get_site_option( 'active_sitewide_plugins', array() ) ) );
+	}
+
+	/**
 	 * Detect CookieYes before its browser script or consent cookie exists.
 	 * Network-activated plugins are absent from the site's active_plugins option.
 	 *
 	 * @return bool
 	 */
 	private function cookieyes_active() {
-		$plugin = 'cookie-law-info/cookie-law-info.php';
-		return in_array( $plugin, (array) get_option( 'active_plugins', array() ), true )
-			|| ( is_multisite() && array_key_exists( $plugin, (array) get_site_option( 'active_sitewide_plugins', array() ) ) );
+		return self::cookieyes_installed();
 	}
 
 	/**

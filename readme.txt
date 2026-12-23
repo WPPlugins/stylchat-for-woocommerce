@@ -4,7 +4,7 @@ Tags: woocommerce, ai chatbot, live chat, customer support, shopping assistant
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -67,7 +67,7 @@ Catalog jobs run in background batches through Action Scheduler. The default bat
 Yes. The plugin declares HPOS compatibility and reads orders only through the WooCommerce order API, so it works with both HPOS and legacy post storage.
 
 = Does the widget wait for cookie consent? =
-Yes. Select the consent integration and category under WooCommerce > Settings > Stylchat AI > Privacy & Consent. The default is WP Consent API: your banner must share an explicit choice through this API. Installing the API alone is insufficient. Custom mode supports other banners through a site adapter (see consent-integration.md). Both external modes keep chat blocked until explicit consent arrives, never reuse built-in opt-in, and never show a second prompt. Built-in mode must be selected explicitly; it offers a widget-scoped "Load chat assistant" button and withdrawal control. Withdrawal stops chat and clears its browser storage without reloading the page. With WP Consent API, an explicit denial of the Stylchat service blocks chat even when its category is allowed. Loading sends the visitor's IP address and user agent to Stylchat. Connect your banner or select built-in mode, then clear page/script caches and verify consent acceptance and withdrawal.
+Yes. Select the consent integration and category under WooCommerce > Settings > Stylchat AI > Privacy & Consent. The default is Automatic: it uses your banner when it supports WP Consent API (or CookieYes) and otherwise shows a "Load chat assistant" button. In WP Consent API mode your banner must share an explicit choice through this API. Installing the API alone is insufficient. Custom mode supports other banners through a site adapter (see consent-integration.md). Both external modes keep chat blocked until explicit consent arrives, never reuse built-in opt-in, and never show a second prompt. Built-in mode, also used by Automatic when there is no banner, offers a widget-scoped "Load chat assistant" button and withdrawal control. Withdrawal stops chat and clears its browser storage without reloading the page. With WP Consent API, an explicit denial of the Stylchat service blocks chat even when its category is allowed. Loading sends the visitor's IP address and user agent to Stylchat. After changing this setting, clear page/script caches and verify consent acceptance and withdrawal.
 
 = Does the widget display a Stylchat credit? =
 Not by default when installed through this plugin. An administrator can enable "Show Widget Credit" in Stylchat settings to display the widget footer credit and link. The chat widget works with this setting off.
@@ -80,11 +80,17 @@ Communication with Stylchat uses HTTPS. In-chat order lookups require order numb
 
 == Screenshots ==
 
-1. Current store connection, AJAX cart bridge and catalog synchronization status.
-2. Current product recommendation card with price, Add to cart and View product actions.
-3. Privacy settings: consent integration, consent category and optional widget credit.
+1. Store connection and catalog sync status.
+2. Settings: add to cart, sync batch size, consent and widget credit.
+3. A shopper adds a product to the cart from the chat.
+4. The chat assistant on the store.
+5. Order tracking in the chat.
+6. A product suggestion in the chat.
 
 == Changelog ==
+
+= 1.1.1 =
+* Fix: the chat now shows a "Load chat assistant" button on stores without a consent banner instead of staying hidden. A saved consent setting is kept.
 
 = 1.1.0 =
 * Update brand logo and directory assets.
@@ -117,6 +123,9 @@ Communication with Stylchat uses HTTPS. In-chat order lookups require order numb
 * Include order lookup, privacy hooks, optional widget credit and HPOS declarations.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Stores without a consent banner and no saved consent setting now show the chat opt-in button.
 
 = 1.1.0 =
 Updates brand identity and visual assets.

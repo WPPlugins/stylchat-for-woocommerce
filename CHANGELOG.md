@@ -5,6 +5,11 @@ Development history for **Stylchat for WooCommerce**. 1.0.4 is the first version
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-12-23
+
+### Fixed
+- Chat stayed hidden on stores without a consent banner. The consent integration now defaults to Automatic: WP Consent API or CookieYes when present, otherwise the "Load chat assistant" button. A saved choice is kept.
+
 ## [1.1.0] - 2026-11-20
 
 ### Changed

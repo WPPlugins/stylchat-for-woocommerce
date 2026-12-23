@@ -79,13 +79,14 @@ class Stylchat_Settings {
 				'title'   => __( 'Consent integration', 'stylchat-for-woocommerce' ),
 				'id'      => 'stylchat_consent_mode',
 				'type'    => 'select',
-				'default' => 'wp_consent_api',
+				'default' => 'auto',
 				'options' => array(
+					'auto'           => __( 'Automatic (recommended)', 'stylchat-for-woocommerce' ),
 					'wp_consent_api' => __( 'WP Consent API (site banner)', 'stylchat-for-woocommerce' ),
 					'custom' => __( 'Custom banner integration', 'stylchat-for-woocommerce' ),
 					'builtin' => __( 'Stylchat built-in consent', 'stylchat-for-woocommerce' ),
 				),
-				'desc' => __( 'External integrations keep chat blocked until explicit consent arrives. They never show a second prompt. WP Consent API must be connected to your banner; installing it alone is insufficient. Custom integrations require an adapter; see consent-integration.md in the plugin.', 'stylchat-for-woocommerce' ),
+				'desc' => __( 'Automatic uses your consent banner when it supports WP Consent API (or CookieYes), and otherwise shows a "Load chat assistant" button so shoppers can opt in. External integrations keep chat blocked until explicit consent arrives. They never show a second prompt. WP Consent API must be connected to your banner; installing it alone is insufficient. Custom integrations require an adapter; see consent-integration.md in the plugin.', 'stylchat-for-woocommerce' ),
 			),
 			array(
 				'title' => __( 'Consent category', 'stylchat-for-woocommerce' ),

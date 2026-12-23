@@ -2,7 +2,9 @@
 
 Configure WooCommerce > Settings > Stylchat AI > Privacy & Consent.
 
-## WP Consent API (default)
+## WP Consent API
+
+The default, Automatic, selects this mode when the WP Consent API is active, uses the CookieYes banner when only CookieYes is active, and otherwise uses the built-in "Load chat assistant" button.
 
 Install WP Consent API and connect your banner to it. The selected category
 (marketing, statistics, or preferences) must have an explicit `allow` choice.

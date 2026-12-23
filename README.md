@@ -9,7 +9,7 @@ Official WordPress & WooCommerce plugin for **Stylchat AI**. Chat, WooCommerce a
 - **1-Click Connect (Zero API Keys)**: Sign in to Stylchat and choose a widget. The plugin exchanges a one-time code for a private store token.
 - **Real-Time Store Context**: Injects live product details, cart state, and customer identity into the chat widget for hyper-personalized conversations.
 - **In-Chat Add to Cart**: Shoppers can add recommended products or variations to their cart directly from interactive AI chat cards without leaving the page.
-- **Action Scheduler Background Sync (Managed)**: Syncs eligible products in background batches within the plan limit. BYOI widgets use your own workflow rather than a Stylchat-synced product catalog.
+- **Action Scheduler Background Sync (Managed)**: Syncs eligible products in background batches within the plan limit.
 - **Instant Inventory & Price Accuracy**: Real-time event hooks automatically update prices and out-of-stock statuses in the AI knowledge base.
 - **Secure Order Tracking**:
   - **Logged-in Customers**: Automatically prefills billing email so shoppers can track orders seamlessly.

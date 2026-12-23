@@ -133,11 +133,16 @@ class Stylchat_Admin {
 		}
 		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 		if ( $screen && ( false !== strpos( $screen->id, 'stylchat' ) || ( 'woocommerce_page_wc-settings' === $screen->id && isset( $_GET['tab'] ) && 'stylchat' === $_GET['tab'] ) ) ) {
-			$mode = get_option( 'stylchat_consent_mode', 'wp_consent_api' );
-			if ( 'builtin' !== $mode ) {
-				$message = 'custom' === $mode
-					? __( 'Custom consent requires a banner adapter. Chat stays blocked until the adapter reports explicit consent. Verify acceptance and withdrawal on your storefront before using this mode.', 'stylchat-for-woocommerce' )
-					: __( 'WP Consent API must be installed and connected to your cookie banner. Installing the API alone does not connect consent. Chat stays blocked until your banner shares an explicit choice. Verify acceptance and withdrawal on your storefront.', 'stylchat-for-woocommerce' );
+			// The effective mode: "auto" resolves to what this store actually has.
+			$mode = Stylchat_Widget::consent_mode();
+			if ( 'wp_consent_api' === $mode || 'custom' === $mode ) {
+				if ( 'custom' === $mode ) {
+					$message = __( 'Custom consent requires a banner adapter. Chat stays blocked until the adapter reports explicit consent. Verify acceptance and withdrawal on your storefront before using this mode.', 'stylchat-for-woocommerce' );
+				} elseif ( function_exists( 'wp_has_consent' ) ) {
+					$message = __( 'Chat stays blocked until your cookie banner shares an explicit choice through WP Consent API. Installing the API alone does not connect consent. Connect your banner, or choose Stylchat built-in consent under WooCommerce > Settings > Stylchat AI, then verify acceptance and withdrawal on your storefront.', 'stylchat-for-woocommerce' );
+				} else {
+					$message = __( 'The chat is hidden for all shoppers: consent is set to WP Consent API, but that plugin is not active. Choose Automatic under WooCommerce > Settings > Stylchat AI, or install a cookie banner that supports WP Consent API.', 'stylchat-for-woocommerce' );
+				}
 				echo '<div class="notice notice-warning"><p><strong>Stylchat consent setup:</strong> ' . esc_html( $message ) . '</p></div>';
 			}
 		}

@@ -3,7 +3,7 @@
  * Plugin Name:       Stylchat for WooCommerce
  * Plugin URI:        https://www.stylchat.com/woocommerce
  * Description:       AI shopping chat with product catalog sync, WooCommerce add-to-cart, order lookup and configurable visitor consent.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Author:            Stylchat
  * Author URI:        https://www.stylchat.com
  * License:           GPL-2.0-or-later
@@ -74,7 +74,7 @@ add_action(
 
 // Define Plugin Constants.
 if ( ! defined( 'STYLCHAT_WC_VERSION' ) ) {
-	define( 'STYLCHAT_WC_VERSION', '1.1.0' );
+	define( 'STYLCHAT_WC_VERSION', '1.1.1' );
 }
 if ( ! defined( 'STYLCHAT_WC_FILE' ) ) {
 	define( 'STYLCHAT_WC_FILE', __FILE__ );
