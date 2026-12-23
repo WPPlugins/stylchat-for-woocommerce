@@ -2,9 +2,9 @@
 Contributors: stylchat
 Tags: woocommerce, ai chatbot, live chat, customer support, shopping assistant
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.9
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ WooCommerce must be installed and activated before activating this plugin.
 
 * **Store Connection**: Connect your WooCommerce store to your Stylchat account through the connection flow. A direct Widget ID installs chat without catalog synchronization.
 * **In-Chat Add-to-Cart**: Shoppers can add recommended products from chat, select available product options, and open their cart or checkout. Cart display updates depend on the store theme.
-* **Managed Catalog Synchronization**: Sync product titles, descriptions, variations, prices, images, stock status and categories using background jobs. Current product limits are Free: 20, Starter: 5,000 and Pro: 10,000. BYOI widgets use your own workflow instead of a Stylchat-synced catalog.
+* **Managed Catalog Synchronization**: Sync product titles, descriptions, variations, prices, images, stock status and categories using background jobs. Current product limits are Free: 20, Starter: 5,000 and Pro: 10,000.
 * **Order Lookup**: Shoppers can look up their WooCommerce order status with their order number and billing email. This shows information recorded in WooCommerce; it is not a carrier tracking service.
 * **Privacy Tools**: Adds suggested text to the WordPress privacy policy guide and personal data export/erase hooks. The chat widget never loads before the visitor consents: it follows the selected WP Consent API, custom banner, or built-in consent mode. External modes never display a second prompt.
 * **Optional Widget Credit**: The widget footer credit and link are off by default on this WordPress site. An administrator can opt in under Stylchat settings; chat works without the credit.
@@ -58,7 +58,7 @@ This plugin relies on Stylchat, a service operated by Trailops LLC. It does not 
 No. This plugin requires WooCommerce. Catalog sync additionally needs a connected Managed widget.
 
 = Which Stylchat plans include catalog sync? =
-Catalog sync needs a connected Managed widget. Current limits are Free: 20 products, Starter: 5,000 products and Pro: 10,000 products. Other service limits and available features depend on your plan. BYOI (bring your own infrastructure) widgets can be installed with a Widget ID, but products are not synced to Stylchat: your own workflow answers product questions.
+Catalog sync needs a connected Managed widget. Current limits are Free: 20 products, Starter: 5,000 products and Pro: 10,000 products. Other service limits and available features depend on your plan.
 
 = Does catalog synchronization slow down my store? =
 Catalog jobs run in background batches through Action Scheduler. The default batch size is 50 and can be adjusted from 10 to 250 in settings. Background work still uses server resources; choose a batch size appropriate for your hosting.
@@ -85,6 +85,9 @@ Communication with Stylchat uses HTTPS. In-chat order lookups require order numb
 3. Privacy settings: consent integration, consent category and optional widget credit.
 
 == Changelog ==
+
+= 1.1.0 =
+* Update brand logo and directory assets.
 
 = 1.0.9 =
 * Remove the widget CSS reset stylesheet. The hosted chat widget now renders in its own Shadow DOM, so your theme's CSS can no longer change its shape, fonts or colors, and the reset is no longer needed.
@@ -114,6 +117,9 @@ Communication with Stylchat uses HTTPS. In-chat order lookups require order numb
 * Include order lookup, privacy hooks, optional widget credit and HPOS declarations.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Updates brand identity and visual assets.
 
 = 1.0.9 =
 Removes the widget reset stylesheet, which the isolated widget no longer needs. Purge page and asset caches after updating.
